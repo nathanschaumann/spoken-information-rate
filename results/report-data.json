@@ -1,0 +1,907 @@
+{
+ "langs": [
+  "es",
+  "pt",
+  "fr",
+  "ru",
+  "hy"
+ ],
+ "n": {
+  "A": 125,
+  "B": 37,
+  "combined": 162
+ },
+ "verbosity": {
+  "A": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 0.9534,
+    "lo": 0.9464,
+    "hi": 0.9607
+   },
+   "fr": {
+    "m": 1.013,
+    "lo": 1.0029,
+    "hi": 1.0237
+   },
+   "ru": {
+    "m": 0.7713,
+    "lo": 0.7612,
+    "hi": 0.7815
+   },
+   "hy": {
+    "m": 0.7496,
+    "lo": 0.7387,
+    "hi": 0.7613
+   }
+  },
+  "B": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 0.9836,
+    "lo": 0.9545,
+    "hi": 1.0127
+   },
+   "fr": {
+    "m": 1.0544,
+    "lo": 1.0274,
+    "hi": 1.0823
+   },
+   "ru": {
+    "m": 0.8657,
+    "lo": 0.8262,
+    "hi": 0.911
+   },
+   "hy": {
+    "m": 0.7923,
+    "lo": 0.7485,
+    "hi": 0.8425
+   }
+  },
+  "combined": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 0.9603,
+    "lo": 0.9516,
+    "hi": 0.9691
+   },
+   "fr": {
+    "m": 1.0225,
+    "lo": 1.0122,
+    "hi": 1.0331
+   },
+   "ru": {
+    "m": 0.7928,
+    "lo": 0.7795,
+    "hi": 0.8072
+   },
+   "hy": {
+    "m": 0.7594,
+    "lo": 0.7459,
+    "hi": 0.7738
+   }
+  }
+ },
+ "verbosity_split": {
+  "A": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 0.9535,
+    "lo": 0.9465,
+    "hi": 0.9607
+   },
+   "fr": {
+    "m": 1.0747,
+    "lo": 1.0635,
+    "hi": 1.0866
+   },
+   "ru": {
+    "m": 0.7712,
+    "lo": 0.7612,
+    "hi": 0.7815
+   },
+   "hy": {
+    "m": 0.7496,
+    "lo": 0.7386,
+    "hi": 0.7613
+   }
+  },
+  "B": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 0.9836,
+    "lo": 0.9545,
+    "hi": 1.0127
+   },
+   "fr": {
+    "m": 1.0919,
+    "lo": 1.0653,
+    "hi": 1.1184
+   },
+   "ru": {
+    "m": 0.8657,
+    "lo": 0.8262,
+    "hi": 0.911
+   },
+   "hy": {
+    "m": 0.7923,
+    "lo": 0.7485,
+    "hi": 0.8425
+   }
+  },
+  "combined": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 0.9603,
+    "lo": 0.9516,
+    "hi": 0.9692
+   },
+   "fr": {
+    "m": 1.0786,
+    "lo": 1.068,
+    "hi": 1.0895
+   },
+   "ru": {
+    "m": 0.7928,
+    "lo": 0.7794,
+    "hi": 0.8072
+   },
+   "hy": {
+    "m": 0.7593,
+    "lo": 0.7458,
+    "hi": 0.7738
+   }
+  }
+ },
+ "verbosity_syl": {
+  "A": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 0.9752,
+    "lo": 0.9687,
+    "hi": 0.9818
+   },
+   "fr": {
+    "m": 0.7799,
+    "lo": 0.7731,
+    "hi": 0.7868
+   },
+   "ru": {
+    "m": 0.9518,
+    "lo": 0.941,
+    "hi": 0.9627
+   },
+   "hy": {
+    "m": 0.8701,
+    "lo": 0.8567,
+    "hi": 0.8832
+   }
+  },
+  "B": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 1.0131,
+    "lo": 0.9901,
+    "hi": 1.0356
+   },
+   "fr": {
+    "m": 0.7813,
+    "lo": 0.7643,
+    "hi": 0.7977
+   },
+   "ru": {
+    "m": 1.05,
+    "lo": 1.0031,
+    "hi": 1.0999
+   },
+   "hy": {
+    "m": 0.9087,
+    "lo": 0.8824,
+    "hi": 0.9377
+   }
+  },
+  "combined": {
+   "es": {
+    "m": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "pt": {
+    "m": 0.9838,
+    "lo": 0.9761,
+    "hi": 0.9914
+   },
+   "fr": {
+    "m": 0.7803,
+    "lo": 0.7737,
+    "hi": 0.7868
+   },
+   "ru": {
+    "m": 0.9742,
+    "lo": 0.9591,
+    "hi": 0.9902
+   },
+   "hy": {
+    "m": 0.8789,
+    "lo": 0.8665,
+    "hi": 0.891
+   }
+  }
+ },
+ "index": {
+  "provisional": {
+   "A": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 1.0508,
+     "lo": 1.0429,
+     "hi": 1.0584
+    },
+    "fr": {
+     "m": 1.316,
+     "lo": 1.3027,
+     "hi": 1.3289
+    },
+    "ru": {
+     "m": 0.9376,
+     "lo": 0.9255,
+     "hi": 0.9496
+    },
+    "hy": {
+     "m": 1.1135,
+     "lo": 1.0969,
+     "hi": 1.1296
+    }
+   },
+   "B": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 1.0257,
+     "lo": 0.9942,
+     "hi": 1.0587
+    },
+    "fr": {
+     "m": 1.2683,
+     "lo": 1.2357,
+     "hi": 1.3014
+    },
+    "ru": {
+     "m": 0.8479,
+     "lo": 0.8103,
+     "hi": 0.8831
+    },
+    "hy": {
+     "m": 1.0771,
+     "lo": 1.0197,
+     "hi": 1.1334
+    }
+   },
+   "combined": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 1.045,
+     "lo": 1.0356,
+     "hi": 1.0547
+    },
+    "fr": {
+     "m": 1.3051,
+     "lo": 1.292,
+     "hi": 1.3179
+    },
+    "ru": {
+     "m": 0.9171,
+     "lo": 0.9031,
+     "hi": 0.9307
+    },
+    "hy": {
+     "m": 1.1052,
+     "lo": 1.0872,
+     "hi": 1.1234
+    }
+   }
+  },
+  "audio_bible": {
+   "A": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 0.8498,
+     "lo": 0.8434,
+     "hi": 0.856
+    },
+    "fr": {
+     "m": 1.2257,
+     "lo": 1.2133,
+     "hi": 1.2377
+    },
+    "ru": {
+     "m": 0.9048,
+     "lo": 0.8931,
+     "hi": 0.9164
+    },
+    "hy": {
+     "m": 1.031,
+     "lo": 1.0157,
+     "hi": 1.0459
+    }
+   },
+   "B": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 0.8296,
+     "lo": 0.8041,
+     "hi": 0.8562
+    },
+    "fr": {
+     "m": 1.1813,
+     "lo": 1.151,
+     "hi": 1.2121
+    },
+    "ru": {
+     "m": 0.8183,
+     "lo": 0.7819,
+     "hi": 0.8523
+    },
+    "hy": {
+     "m": 0.9973,
+     "lo": 0.9442,
+     "hi": 1.0495
+    }
+   },
+   "combined": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 0.8452,
+     "lo": 0.8376,
+     "hi": 0.853
+    },
+    "fr": {
+     "m": 1.2156,
+     "lo": 1.2034,
+     "hi": 1.2275
+    },
+    "ru": {
+     "m": 0.885,
+     "lo": 0.8715,
+     "hi": 0.8982
+    },
+    "hy": {
+     "m": 1.0233,
+     "lo": 1.0067,
+     "hi": 1.0403
+    }
+   }
+  },
+  "literature_pellegrino": {
+   "A": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": null,
+    "fr": {
+     "m": 1.1887,
+     "lo": 1.1767,
+     "hi": 1.2004
+    },
+    "ru": null,
+    "hy": null
+   },
+   "B": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": null,
+    "fr": {
+     "m": 1.1456,
+     "lo": 1.1162,
+     "hi": 1.1755
+    },
+    "ru": null,
+    "hy": null
+   },
+   "combined": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": null,
+    "fr": {
+     "m": 1.1789,
+     "lo": 1.167,
+     "hi": 1.1904
+    },
+    "ru": null,
+    "hy": null
+   }
+  },
+  "literature_bradlow": {
+   "A": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 0.923,
+     "lo": 0.9161,
+     "hi": 0.9298
+    },
+    "fr": null,
+    "ru": {
+     "m": 1.0365,
+     "lo": 1.0231,
+     "hi": 1.0498
+    },
+    "hy": null
+   },
+   "B": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 0.901,
+     "lo": 0.8733,
+     "hi": 0.93
+    },
+    "fr": null,
+    "ru": {
+     "m": 0.9374,
+     "lo": 0.8957,
+     "hi": 0.9763
+    },
+    "hy": null
+   },
+   "combined": {
+    "es": {
+     "m": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "pt": {
+     "m": 0.918,
+     "lo": 0.9097,
+     "hi": 0.9264
+    },
+    "fr": null,
+    "ru": {
+     "m": 1.0138,
+     "lo": 0.9984,
+     "hi": 1.0289
+    },
+    "hy": null
+   }
+  }
+ },
+ "per_source_verbosity": {
+  "en": {
+   "es": 1.0,
+   "pt": 0.9549,
+   "fr": 1.0165,
+   "ru": 0.7853,
+   "hy": 0.7802
+  },
+  "zh": {
+   "es": 1.0,
+   "pt": 0.9451,
+   "fr": 1.0048,
+   "ru": 0.7712,
+   "hy": 0.75
+  },
+  "fi": {
+   "es": 1.0,
+   "pt": 0.9588,
+   "fr": 1.0117,
+   "ru": 0.7576,
+   "hy": 0.7277
+  },
+  "ja": {
+   "es": 1.0,
+   "pt": 0.9499,
+   "fr": 1.0119,
+   "ru": 0.7746,
+   "hy": 0.7414
+  },
+  "tr": {
+   "es": 1.0,
+   "pt": 0.9583,
+   "fr": 1.0203,
+   "ru": 0.7675,
+   "hy": 0.7489
+  },
+  "udhr": {
+   "es": 1.0,
+   "pt": 0.9802,
+   "fr": 1.0489,
+   "ru": 0.8738,
+   "hy": 0.7719
+  },
+  "bible": {
+   "es": 1.0,
+   "pt": 1.0011,
+   "fr": 1.0828,
+   "ru": 0.8243,
+   "hy": 0.8977
+  }
+ },
+ "per_register_verbosity": {
+  "casual": {
+   "es": 1.0,
+   "pt": 0.9596,
+   "fr": 1.0435,
+   "ru": 0.8199,
+   "hy": 0.7503
+  },
+  "dialogue": {
+   "es": 1.0,
+   "pt": 0.9913,
+   "fr": 1.0691,
+   "ru": 0.8262,
+   "hy": 0.832
+  },
+  "expository-wiki": {
+   "es": 1.0,
+   "pt": 0.944,
+   "fr": 1.0041,
+   "ru": 0.7504,
+   "hy": 0.7397
+  },
+  "legal": {
+   "es": 1.0,
+   "pt": 0.9802,
+   "fr": 1.0489,
+   "ru": 0.8738,
+   "hy": 0.7719
+  },
+  "narrative": {
+   "es": 1.0,
+   "pt": 0.939,
+   "fr": 1.0045,
+   "ru": 0.7845,
+   "hy": 0.7361
+  },
+  "news": {
+   "es": 1.0,
+   "pt": 0.9402,
+   "fr": 0.9713,
+   "ru": 0.7309,
+   "hy": 0.6956
+  },
+  "scripture": {
+   "es": 1.0,
+   "pt": 1.0011,
+   "fr": 1.0828,
+   "ru": 0.8243,
+   "hy": 0.8977
+  },
+  "technical": {
+   "es": 1.0,
+   "pt": 0.9513,
+   "fr": 0.9739,
+   "ru": 0.7326,
+   "hy": 0.7217
+  }
+ },
+ "wpm": {
+  "provisional": {
+   "es": 146,
+   "pt": 146,
+   "fr": 194,
+   "ru": 105,
+   "hy": 121
+  },
+  "audio_bible": {
+   "es": 159.5,
+   "pt": 129.0,
+   "fr": 197.4,
+   "ru": 110.7,
+   "hy": 122.4
+  },
+  "literature_pellegrino": {
+   "es": 236.7,
+   "pt": null,
+   "fr": 284.1,
+   "ru": null,
+   "hy": null
+  },
+  "literature_bradlow": {
+   "es": 157.1,
+   "pt": 138.0,
+   "fr": null,
+   "ru": 124.9,
+   "hy": null
+  }
+ },
+ "spw": {
+  "es": 1.982,
+  "pt": 2.039,
+  "fr": 1.517,
+  "ru": 2.416,
+  "hy": 2.263
+ },
+ "audio_sylsec": {
+  "es": 4.82,
+  "pt": 4.1,
+  "fr": 4.54,
+  "ru": 3.82,
+  "hy": 3.86
+ },
+ "audio_chapters": {
+  "es": {
+   "1": {
+    "sec": 315.69,
+    "w": 811
+   },
+   "2": {
+    "sec": 235.05,
+    "w": 631
+   },
+   "3": {
+    "sec": 229.15,
+    "w": 596
+   },
+   "4": {
+    "sec": 294.82,
+    "w": 806
+   },
+   "5": {
+    "sec": 310.2,
+    "w": 837
+   },
+   "6": {
+    "sec": 439.46,
+    "w": 1171
+   }
+  },
+  "pt": {
+   "1": {
+    "sec": 374.26,
+    "w": 777
+   },
+   "2": {
+    "sec": 272.38,
+    "w": 574
+   },
+   "3": {
+    "sec": 272.23,
+    "w": 616
+   },
+   "4": {
+    "sec": 356.13,
+    "w": 769
+   },
+   "5": {
+    "sec": 355.71,
+    "w": 767
+   },
+   "6": {
+    "sec": 519.71,
+    "w": 1110
+   }
+  },
+  "fr": {
+   "1": {
+    "sec": 275.7,
+    "w": 876
+   },
+   "2": {
+    "sec": 205.79,
+    "w": 678
+   },
+   "3": {
+    "sec": 203.44,
+    "w": 656
+   },
+   "4": {
+    "sec": 266.97,
+    "w": 895
+   },
+   "5": {
+    "sec": 270.32,
+    "w": 900
+   },
+   "6": {
+    "sec": 386.74,
+    "w": 1300
+   }
+  },
+  "ru": {
+   "1": {
+    "sec": 387.03,
+    "w": 660
+   },
+   "2": {
+    "sec": 272.51,
+    "w": 492
+   },
+   "3": {
+    "sec": 270.84,
+    "w": 492
+   },
+   "4": {
+    "sec": 344.14,
+    "w": 634
+   },
+   "5": {
+    "sec": 337.16,
+    "w": 668
+   },
+   "6": {
+    "sec": 485.3,
+    "w": 929
+   }
+  },
+  "hy": {
+   "1": {
+    "sec": 348.1,
+    "w": 692
+   },
+   "2": {
+    "sec": 260.5,
+    "w": 562
+   },
+   "3": {
+    "sec": 281.28,
+    "w": 557
+   },
+   "4": {
+    "sec": 320.86,
+    "w": 692
+   },
+   "5": {
+    "sec": 352.78,
+    "w": 720
+   },
+   "6": {
+    "sec": 506.57,
+    "w": 970
+   }
+  }
+ },
+ "duration_index": {
+  "es": 1.0,
+  "pt": 0.849,
+  "fr": 1.134,
+  "ru": 0.868,
+  "hy": 0.882
+ },
+ "samples": [
+  {
+   "id": "en-p12",
+   "register": "dialogue",
+   "source_text": "- Please tell me the coffee machine is fixed. I have three meetings before lunch.\n- It's not fixed, it's worse. Someone tried to descale it with vinegar and now everything tastes like a pickle.\n- You're joking.\n- I wish. Facilities says a technician can't come until Thursday.\n- Thursday? That's basically a national emergency.\n- I brought my little travel kettle from home, if you want to do pour-over at your desk.\n- You're a lifesaver. Where's the good coffee though, all we have is that instant stuff from the supply closet.\n- I stashed a bag of the good beans in my drawer weeks ago, for exactly this situation.\n- You're the smartest person in this building.\n- I know. Grinder's on my desk. Bring a mug and your dignity, because it's going to be a long three days.",
+   "origin_ref": null,
+   "tr": {
+    "es": {
+     "text": "- Por favor, dime que arreglaron la máquina de café. Tengo tres reuniones antes del almuerzo.\n- No la arreglaron, está peor. Alguien intentó desincrustarla con vinagre y ahora todo sabe a pepinillo.\n- Estás bromeando.\n- Ojalá. Mantenimiento dice que el técnico no puede venir hasta el jueves.\n- ¿El jueves? Eso es prácticamente una emergencia nacional.\n- Traje mi hervidor de viaje de casa, por si quieres hacer café de goteo en tu escritorio.\n- Eres mi salvación. Aunque, ¿dónde está el café bueno? Solo tenemos ese instantáneo del clóset de suministros.\n- Escondí una bolsa de granos buenos en mi cajón hace semanas, justo para una situación así.\n- Eres la persona más inteligente de este edificio.\n- Lo sé. El molinillo está en mi escritorio. Trae una taza y tu dignidad, porque van a ser tres días muy largos.",
+     "w": 133,
+     "sec_audio": 50.0,
+     "sec_req": 54.7
+    },
+    "pt": {
+     "text": "- Por favor, me diga que a máquina de café foi consertada. Tenho três reuniões antes do almoço.\n- Não foi consertada, ficou pior. Alguém tentou descalcificar ela com vinagre e agora tudo tem gosto de picles.\n- Você está brincando.\n- Quem dera. A manutenção disse que o técnico só vem na quinta.\n- Quinta? Isso é praticamente uma emergência nacional.\n- Trouxe minha chaleirinha de viagem de casa, se você quiser fazer café coado na sua mesa.\n- Você é um salva-vidas. Mas cadê o café bom, só temos aquele solúvel do armário de suprimentos.\n- Escondi um pacote dos grãos bons na minha gaveta semanas atrás, exatamente para uma situação dessas.\n- Você é a pessoa mais inteligente deste prédio.\n- Eu sei. O moedor está na minha mesa. Traga uma caneca e sua dignidade, porque vão ser três dias longos.",
+     "w": 134,
+     "sec_audio": 62.3,
+     "sec_req": 55.1
+    },
+    "fr": {
+     "text": "- Dis-moi que la machine à café est réparée, s'il te plaît. J'ai trois réunions avant midi.\n- Elle n'est pas réparée, c'est pire. Quelqu'un a essayé de la détartrer au vinaigre et maintenant tout a le goût du cornichon.\n- Tu plaisantes.\n- J'aimerais bien. Les services techniques disent que le technicien ne peut pas venir avant jeudi.\n- Jeudi ? C'est carrément l'état d'urgence national.\n- J'ai apporté ma petite bouilloire de voyage, si tu veux faire du café filtre à ton bureau.\n- Tu me sauves la vie. Mais où est le bon café, on n'a que cet instantané du placard à fournitures.\n- J'ai planqué un paquet de bons grains dans mon tiroir il y a des semaines, exactement pour ce genre de situation.\n- Tu es la personne la plus intelligente de cet immeuble.\n- Je sais. Le moulin est sur mon bureau. Apporte une tasse et ta dignité, parce que ça va être trois longues journées.",
+     "w": 151,
+     "sec_audio": 45.9,
+     "sec_req": 46.7
+    },
+    "ru": {
+     "text": "- Скажи мне, пожалуйста, что кофемашину починили. У меня три встречи до обеда.\n- Не починили, стало ещё хуже. Кто-то попытался очистить её от накипи уксусом, и теперь всё на вкус как маринованный огурец.\n- Ты шутишь.\n- Если бы. Хозяйственный отдел говорит, что техник не сможет прийти раньше четверга.\n- Четверга? Это практически чрезвычайное положение в стране.\n- Я принесла из дома свой походный чайник, если хочешь заварить кофе через фильтр прямо за столом.\n- Ты меня спасаешь. Только где взять нормальный кофе, у нас только тот растворимый из кладовки.\n- Я ещё несколько недель назад припрятала в ящике стола пачку хороших зёрен — как раз на такой случай.\n- Ты самый умный человек в этом здании.\n- Знаю. Кофемолка у меня на столе. Приноси кружку и своё достоинство, потому что нас ждут три долгих дня.",
+     "w": 126,
+     "sec_audio": 68.3,
+     "sec_req": 72.0
+    },
+    "hy": {
+     "text": "- Խնդրում եմ՝ ասա, որ սուրճի ապարատը նորոգել են։ Ես ճաշից առաջ երեք հանդիպում ունեմ։\n- Չեն նորոգել, ավելի վատացել է։ Ինչ-որ մեկը փորձել է քացախով մաքրել կրաքարից, և հիմա ամեն ինչ պղպեղածաղկի համ ունի։\n- Կատակում ես։\n- Երանի թե։ Տնտեսականը ասում է, որ վարպետը մինչև հինգշաբթի չի կարող գալ։\n- Հինգշաբթի՞։ Դա գործնականում ազգային արտակարգ դրություն է։\n- Տնից բերել եմ իմ ճամփորդական թեյնիկը, եթե ուզում ես աշխատասեղանիդ մոտ ձեռքով զտված սուրճ պատրաստել։\n- Դու իմ փրկիչն ես։ Բայց որտե՞ղ է լավ սուրճը, մեզ մոտ միայն այն լուծվող սուրճն է պահեստի պահարանից։\n- Մի քանի շաբաթ առաջ իմ դարակում լավ հատիկների տոպրակ եմ թաքցրել՝ հենց այսպիսի իրավիճակի համար։\n- Դու այս շենքի ամենախելացի մարդն ես։\n- Գիտեմ։ Աղացը իմ սեղանին է։ Բեր բաժակ ու քո արժանապատվությունը, որովհետև երեք երկար օր է լինելու։",
+     "w": 124,
+     "sec_audio": 60.8,
+     "sec_req": 61.5
+    }
+   }
+  },
+  {
+   "id": "zh-p16",
+   "register": "casual",
+   "source_text": "从上个月开始，我给自己定了个小目标：每天早上跑步三公里。一开始真的特别难，跑五百米就喘得不行，腿也酸得要命。坚持了两个星期以后，慢慢发现呼吸没那么急促了，速度也稍微快了一点。最让我惊讶的是，睡眠质量明显变好了，以前经常失眠，现在基本沾枕头就能睡着。今天早上跑完五公里，看着手机上的记录，心里挺有成就感的。我打算下个月试着报名参加一次十公里的比赛，给自己一个新的挑战，也算是对这段时间坚持的一个交代。",
+   "origin_ref": null,
+   "tr": {
+    "es": {
+     "text": "Desde el mes pasado me puse una pequeña meta: correr tres kilómetros todas las mañanas. Al principio fue realmente muy difícil, con solo quinientos metros ya me quedaba sin aliento y las piernas me dolían muchísimo. Después de aguantar dos semanas, poco a poco noté que ya no respiraba tan agitado y que había ganado algo de velocidad. Lo que más me sorprendió fue que la calidad de mi sueño mejoró notablemente: antes sufría de insomnio con frecuencia, y ahora básicamente me duermo apenas toco la almohada. Esta mañana terminé de correr cinco kilómetros, y al ver el registro en el celular sentí una gran satisfacción. Pienso que el próximo mes voy a intentar inscribirme en una carrera de diez kilómetros, para ponerme un nuevo reto y también como una forma de recompensar todo este tiempo de esfuerzo.",
+     "w": 138,
+     "sec_audio": 51.9,
+     "sec_req": 56.7
+    },
+    "pt": {
+     "text": "Desde o mês passado, estabeleci uma pequena meta para mim: correr três quilômetros toda manhã. No começo foi realmente muito difícil, com quinhentos metros eu já ficava sem fôlego, e as pernas doíam muito. Depois de aguentar duas semanas, fui percebendo aos poucos que a respiração não estava mais tão ofegante, e a velocidade também melhorou um pouco. O que mais me surpreendeu foi que a qualidade do sono melhorou visivelmente: antes eu tinha insônia com frequência, e agora basicamente durmo assim que encosto a cabeça no travesseiro. Hoje de manhã, depois de correr cinco quilômetros, olhando o registro no celular, senti um verdadeiro senso de realização. Pretendo, no mês que vem, tentar me inscrever numa corrida de dez quilômetros, para me dar um novo desafio e também como uma forma de recompensar essa dedicação de todo esse tempo.",
+     "w": 139,
+     "sec_audio": 64.7,
+     "sec_req": 57.1
+    },
+    "fr": {
+     "text": "Depuis le mois dernier, je me suis fixé un petit objectif : courir trois kilomètres tous les matins. Au début, c'était vraiment très dur, au bout de cinq cents mètres j'étais déjà à bout de souffle, et j'avais horriblement mal aux jambes. Après avoir tenu deux semaines, j'ai peu à peu remarqué que je respirais moins vite et que j'avais gagné un peu de vitesse. Ce qui m'a le plus surpris, c'est que la qualité de mon sommeil s'est nettement améliorée : avant, je souffrais souvent d'insomnie, et maintenant je m'endors quasiment dès que ma tête touche l'oreiller. Ce matin, après avoir couru cinq kilomètres, en regardant les statistiques sur mon téléphone, j'ai ressenti une vraie satisfaction. Je compte essayer de m'inscrire le mois prochain à une course de dix kilomètres, pour me lancer un nouveau défi et aussi comme une façon de couronner tous ces efforts.",
+     "w": 145,
+     "sec_audio": 44.1,
+     "sec_req": 44.8
+    },
+    "ru": {
+     "text": "С прошлого месяца я поставил себе небольшую цель: бегать по три километра каждое утро. Поначалу было действительно очень тяжело — уже после пятисот метров я задыхался, а ноги ужасно болели. Продержавшись две недели, я постепенно заметил, что дышать стало легче и скорость немного выросла. Больше всего меня удивило то, что заметно улучшилось качество сна: раньше я часто страдал от бессонницы, а теперь засыпаю почти сразу, стоит голове коснуться подушки. Сегодня утром, пробежав пять километров и посмотрев на статистику в телефоне, я почувствовал настоящее чувство достижения. В следующем месяце планирую попробовать записаться на забег на десять километров — чтобы бросить себе новый вызов и как своего рода итог всей этой упорной работы.",
+     "w": 109,
+     "sec_audio": 59.1,
+     "sec_req": 62.3
+    },
+    "hy": {
+     "text": "Անցյալ ամսվանից ինձ համար մի փոքր նպատակ դրեցի՝ ամեն առավոտ երեք կիլոմետր վազել։ Սկզբում իսկապես շատ դժվար էր, հինգ հարյուր մետրից հետո արդեն շնչահեղձ էի լինում, ոտքերս էլ սարսափելի ցավում էին։ Երկու շաբաթ տոկալուց հետո աստիճանաբար նկատեցի, որ շնչառությունս այնքան էլ արագ չէ, և արագությունս էլ մի քիչ բարձրացավ։ Ամենից շատ ինձ զարմացրեց այն, որ քնիս որակը զգալիորեն լավացավ. նախկինում հաճախ անքնությունից էի տառապում, իսկ հիմա բարձի հպվելուն պես գրեթե անմիջապես քնում եմ։ Այսօր առավոտյան, հինգ կիլոմետր վազելուց հետո, հեռախոսիս գրառմանը նայելով՝ սրտումս մեծ ձեռքբերման զգացում ունեցա։ Մտադիր եմ հաջորդ ամիս փորձել գրանցվել տասը կիլոմետրանոց մրցումի, որպեսզի ինքս ինձ նոր մարտահրավեր դնեմ, և դա նաև այս ամբողջ ժամանակի տոկունությանս մի տեսակ հաշվետվություն կլինի։",
+     "w": 113,
+     "sec_audio": 55.4,
+     "sec_req": 56.0
+    }
+   }
+  }
+ ]
+}

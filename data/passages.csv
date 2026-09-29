@@ -1,0 +1,126 @@
+id,source_lang,register,origin,topic,wikipedia_url
+en-p01,en,expository-wiki,wikipedia,"history, Rosetta Stone",https://en.wikipedia.org/wiki/Rosetta_Stone
+en-p02,en,expository-wiki,wikipedia,"science, photosynthesis",https://en.wikipedia.org/wiki/Photosynthesis
+en-p03,en,expository-wiki,wikipedia,"biography, Marie Curie",https://en.wikipedia.org/wiki/Marie_Curie
+en-p04,en,expository-wiki,wikipedia,"geography, Amazon River",https://en.wikipedia.org/wiki/Amazon_River
+en-p05,en,expository-wiki,wikipedia,"culture, Diwali festival",https://en.wikipedia.org/wiki/Diwali
+en-p06,en,expository-wiki,wikipedia,"sports, Tour de France",https://en.wikipedia.org/wiki/Tour_de_France
+en-p07,en,expository-wiki,wikipedia,"technology, World Wide Web",https://en.wikipedia.org/wiki/World_Wide_Web
+en-p08,en,expository-wiki,wikipedia,"arts, Mona Lisa",https://en.wikipedia.org/wiki/Mona_Lisa
+en-p09,en,expository-wiki,wikipedia,"food, sushi",https://en.wikipedia.org/wiki/Sushi
+en-p10,en,expository-wiki,wikipedia,"nature, monarch butterfly",https://en.wikipedia.org/wiki/Monarch_butterfly
+en-p11,en,dialogue,authored,hiking trip plans,
+en-p12,en,dialogue,authored,office coffee machine,
+en-p13,en,dialogue,authored,roommates splitting pizza,
+en-p14,en,dialogue,authored,parent teen curfew,
+en-p15,en,casual,authored,moving apartments,
+en-p16,en,casual,authored,training for a 5k,
+en-p17,en,casual,authored,learning sourdough baking,
+en-p18,en,technical,authored,changing a bike tire,
+en-p19,en,technical,authored,chili recipe,
+en-p20,en,technical,authored,wifi router troubleshooting,
+en-p21,en,narrative,authored,hiker caught in storm,
+en-p22,en,narrative,authored,lighthouse keeper's last night,
+en-p23,en,narrative,authored,vault heist tension,
+en-p24,en,news,authored,bridge repair announcement,
+en-p25,en,news,authored,whale tracking research,
+zh-p01,zh,expository-wiki,wikipedia,丝绸之路 历史,https://zh.wikipedia.org/zh-cn/丝绸之路
+zh-p02,zh,expository-wiki,wikipedia,光合作用 科学,https://zh.wikipedia.org/zh-cn/光合作用
+zh-p03,zh,expository-wiki,wikipedia,鲁迅 生平,https://zh.wikipedia.org/zh-cn/鲁迅
+zh-p04,zh,expository-wiki,wikipedia,黄山 地理,https://zh.wikipedia.org/zh-cn/黄山
+zh-p05,zh,expository-wiki,wikipedia,昆曲 文化,https://zh.wikipedia.org/zh-cn/昆曲
+zh-p06,zh,expository-wiki,wikipedia,乒乓球 运动,https://zh.wikipedia.org/zh-cn/乒乓球
+zh-p07,zh,expository-wiki,wikipedia,高速铁路 科技,https://zh.wikipedia.org/zh-cn/高速铁路
+zh-p08,zh,expository-wiki,wikipedia,清明上河图 艺术,https://zh.wikipedia.org/zh-cn/清明上河图
+zh-p09,zh,expository-wiki,wikipedia,火锅 饮食,https://zh.wikipedia.org/zh-cn/火锅
+zh-p10,zh,expository-wiki,wikipedia,大熊猫 自然,https://zh.wikipedia.org/zh-cn/大熊猫
+zh-p11,zh,dialogue,authored,周末火锅约饭,
+zh-p12,zh,dialogue,authored,搬家帮忙安排,
+zh-p13,zh,dialogue,authored,同事聊新工作,
+zh-p14,zh,dialogue,authored,国庆旅行安排,
+zh-p15,zh,casual,authored,雨天在家日记,
+zh-p16,zh,casual,authored,晨跑打卡博客,
+zh-p17,zh,casual,authored,糟糕的通勤日记,
+zh-p18,zh,technical,authored,番茄炒蛋食谱,
+zh-p19,zh,technical,authored,手机照片云备份,
+zh-p20,zh,technical,authored,多肉植物养护,
+zh-p21,zh,narrative,authored,旧书店重逢,
+zh-p22,zh,narrative,authored,火车站送别,
+zh-p23,zh,narrative,authored,渔夫与金鱼寓言,
+zh-p24,zh,news,authored,地铁新线通车,
+zh-p25,zh,news,authored,台风预警停课,
+fi-p01,fi,expository-wiki,wikipedia,"talvisota, historia",https://fi.wikipedia.org/wiki/Talvisota
+fi-p02,fi,expository-wiki,wikipedia,"aurinkokunta, tähtitiede",https://fi.wikipedia.org/wiki/Aurinkokunta
+fi-p03,fi,expository-wiki,wikipedia,"Jean Sibelius, säveltäjä",https://fi.wikipedia.org/wiki/Jean_Sibelius
+fi-p04,fi,expository-wiki,wikipedia,"Saimaa, maantiede",https://fi.wikipedia.org/wiki/Saimaa
+fi-p05,fi,expository-wiki,wikipedia,suomalainen sauna,https://fi.wikipedia.org/wiki/Suomalainen_sauna
+fi-p06,fi,expository-wiki,wikipedia,"pesäpallo, urheilu",https://fi.wikipedia.org/wiki/Pes%C3%A4pallo
+fi-p07,fi,expository-wiki,wikipedia,"Nokia, teknologiayhtiö",https://fi.wikipedia.org/wiki/Nokia_(yritys)
+fi-p08,fi,expository-wiki,wikipedia,"Muumit, kirjallisuus",https://fi.wikipedia.org/wiki/Muumi
+fi-p09,fi,expository-wiki,wikipedia,"karjalanpiirakka, ruoka",https://fi.wikipedia.org/wiki/Karjalanpiirakka
+fi-p10,fi,expository-wiki,wikipedia,"ruskeakarhu, luonto",https://fi.wikipedia.org/wiki/Karhu
+fi-p11,fi,dialogue,authored,mökkiviikonlopun suunnittelu,
+fi-p12,fi,dialogue,authored,rikkinäinen kahvinkeitin,
+fi-p13,fi,dialogue,authored,"koiran ulkoilutus, sisarukset",
+fi-p14,fi,dialogue,authored,kirpputorilla tinkiminen,
+fi-p15,fi,casual,authored,"sateinen maanantai, päiväkirja",
+fi-p16,fi,casual,authored,"ensimmäinen hiihtoreissu, blogi",
+fi-p17,fi,casual,authored,muutto uuteen kämppään,
+fi-p18,fi,technical,authored,mustikkapiirakan resepti,
+fi-p19,fi,technical,authored,"polkupyörän nastarenkaat, ohje",
+fi-p20,fi,technical,authored,tomaatin kasvatus parvekkeella,
+fi-p21,fi,narrative,authored,"kettu puistossa, novelli",
+fi-p22,fi,narrative,authored,"lautta saaristossa, novelli",
+fi-p23,fi,narrative,authored,kadonnut kissa löytyy,
+fi-p24,fi,news,authored,kaupungin pyörätiehanke,
+fi-p25,fi,news,authored,myrskyvaroitus Suomenlahdelle,
+ja-p01,ja,expository-wiki,wikipedia,Meiji Restoration,https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E7%B6%AD%E6%96%B0
+ja-p02,ja,expository-wiki,wikipedia,photosynthesis,https://ja.wikipedia.org/wiki/%E5%85%89%E5%90%88%E6%88%90
+ja-p03,ja,expository-wiki,wikipedia,Natsume Soseki,https://ja.wikipedia.org/wiki/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3
+ja-p04,ja,expository-wiki,wikipedia,Mount Fuji,https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B1%B1
+ja-p05,ja,expository-wiki,wikipedia,tea ceremony,https://ja.wikipedia.org/wiki/%E8%8C%B6%E9%81%93
+ja-p06,ja,expository-wiki,wikipedia,sumo wrestling,https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%9B%B8%E6%92%B2
+ja-p07,ja,expository-wiki,wikipedia,Shinkansen,https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B9%B9%E7%B7%9A
+ja-p08,ja,expository-wiki,wikipedia,ukiyo-e woodblock prints,https://ja.wikipedia.org/wiki/%E6%B5%AE%E4%B8%96%E7%B5%B5
+ja-p09,ja,expository-wiki,wikipedia,sushi history,https://ja.wikipedia.org/wiki/%E5%AF%BF%E5%8F%B8
+ja-p10,ja,expository-wiki,wikipedia,cherry blossoms,https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%AF%E3%83%A9
+ja-p11,ja,dialogue,authored,cafe weekend plans,
+ja-p12,ja,dialogue,authored,roommates moving out,
+ja-p13,ja,dialogue,authored,coworkers lunch plans,
+ja-p14,ja,dialogue,authored,family dinner planning,
+ja-p15,ja,casual,authored,mountain hike diary,
+ja-p16,ja,casual,authored,moving to new city,
+ja-p17,ja,casual,authored,new pet cat diary,
+ja-p18,ja,technical,authored,miso soup recipe,
+ja-p19,ja,technical,authored,bike tire puncture repair,
+ja-p20,ja,technical,authored,smartphone initial setup,
+ja-p21,ja,narrative,authored,rainy day encounter,
+ja-p22,ja,narrative,authored,countryside summer vacation,
+ja-p23,ja,narrative,authored,mysterious library,
+ja-p24,ja,news,authored,new library opening,
+ja-p25,ja,news,authored,AI in manufacturing inspection,
+tr-p01,tr,expository-wiki,wikipedia,İstanbul'un fethi,https://tr.wikipedia.org/wiki/İstanbul'un_Fethi
+tr-p02,tr,expository-wiki,wikipedia,fotosentez süreci,https://tr.wikipedia.org/wiki/Fotosentez
+tr-p03,tr,expository-wiki,wikipedia,Aziz Sancar biyografisi,https://tr.wikipedia.org/wiki/Aziz_Sancar
+tr-p04,tr,expository-wiki,wikipedia,Anadolu coğrafyası,https://tr.wikipedia.org/wiki/Anadolu
+tr-p05,tr,expository-wiki,wikipedia,Karagöz ve Hacivat,https://tr.wikipedia.org/wiki/Karagöz_ve_Hacivat
+tr-p06,tr,expository-wiki,wikipedia,yağlı güreş sporu,https://tr.wikipedia.org/wiki/Yağlı_güreş
+tr-p07,tr,expository-wiki,wikipedia,Türksat uydu sistemi,https://tr.wikipedia.org/wiki/Türksat
+tr-p08,tr,expository-wiki,wikipedia,Türk minyatür sanatı,https://tr.wikipedia.org/wiki/Minyatür
+tr-p09,tr,expository-wiki,wikipedia,baklava tatlısı,https://tr.wikipedia.org/wiki/Baklava
+tr-p10,tr,expository-wiki,wikipedia,Pamukkale travertenleri,https://tr.wikipedia.org/wiki/Pamukkale
+tr-p11,tr,dialogue,authored,hafta sonu planları,
+tr-p12,tr,dialogue,authored,iş yolu trafiği,
+tr-p13,tr,dialogue,authored,ev ödevi yardımı,
+tr-p14,tr,dialogue,authored,pazarda pazarlık,
+tr-p15,tr,casual,authored,yağmurlu gün günlüğü,
+tr-p16,tr,casual,authored,mantı yapmayı öğrenmek,
+tr-p17,tr,casual,authored,Kapadokya balon turu,
+tr-p18,tr,technical,authored,Türk çayı demleme,
+tr-p19,tr,technical,authored,balkonda fesleğen yetiştirme,
+tr-p20,tr,technical,authored,bisiklet lastiği tamiri,
+tr-p21,tr,narrative,authored,yaşlı balıkçı hikayesi,
+tr-p22,tr,narrative,authored,kayıp kedi bulmak,
+tr-p23,tr,narrative,authored,trende bir hikaye,
+tr-p24,tr,news,authored,belediye bisiklet yolu,
+tr-p25,tr,news,authored,elektrikli toplu taşıma,

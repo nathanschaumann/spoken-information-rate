@@ -1,0 +1,682 @@
+[
+  {
+    "id": "en-p03-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p03-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p03-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p03-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p03-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p12-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p12-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p12-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p12-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p12-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "slightly-off",
+    "register_match": "yes",
+    "verbosity_bias": "neutral",
+    "note": "Word chosen for \"pickle\" (պղպեղածաղկի, lit. pepper-flower) is not the standard Armenian term for a pickled cucumber and reads oddly to a native speaker."
+  },
+  {
+    "id": "en-p19-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p19-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p19-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p19-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "en-p19-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p03-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p03-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p03-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p03-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "minor",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "padded",
+    "note": "Adds a parenthetical gloss \"(цзавэнь)\" explaining the zawen essay genre that the source lists without explanation."
+  },
+  {
+    "id": "zh-p03-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p12-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p12-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p12-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p12-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p12-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p19-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p19-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p19-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p19-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "zh-p19-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p03-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p03-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p03-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p03-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p03-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p12-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p12-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p12-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p12-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p12-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p19-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p19-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p19-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p19-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "fi-p19-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p03-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p03-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p03-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p03-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "minor",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "padded",
+    "note": "Adds interpretive framing (\"the text has survived\") around the lecture record that the source does not state."
+  },
+  {
+    "id": "ja-p03-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "minor",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "padded",
+    "note": "Adds the same interpretive \"has been preserved\" framing around the lecture record that the source does not state."
+  },
+  {
+    "id": "ja-p12-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p12-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p12-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p12-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p12-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p19-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p19-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p19-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p19-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "ja-p19-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p03-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p03-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p03-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p03-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p03-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p12-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p12-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p12-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p12-ru",
+    "target_lang": "ru",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p12-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p19-es",
+    "target_lang": "es",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p19-pt",
+    "target_lang": "pt",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p19-fr",
+    "target_lang": "fr",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  },
+  {
+    "id": "tr-p19-ru",
+    "target_lang": "ru",
+    "omissions": "minor",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral",
+    "note": "Flattens \"prioritizes seeds over leaves\" into an absolute \"produces seeds, not leaves,\" losing the source's degree-of-emphasis nuance (other 4 languages keep it)."
+  },
+  {
+    "id": "tr-p19-hy",
+    "target_lang": "hy",
+    "omissions": "none",
+    "additions": "none",
+    "naturalness": "native-like",
+    "register_match": "yes",
+    "verbosity_bias": "neutral"
+  }
+]
