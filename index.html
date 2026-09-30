@@ -18,200 +18,78 @@
 <style>
 :root {
   color-scheme: light;
-  --surface: #fcfcfb; --page: #f9f9f7;
-  --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
-  --grid: #e1e0d9; --axis: #c3c2b7; --ring: rgba(11,11,11,0.10);
+  --page: #f9f9f7; --ink: #0b0b0b; --ink-2: #52514e; --muted: #6b6a65;
+  --grid: #e1e0d9; --axis: #c3c2b7; --link: #1F4E79;
   --es: #2a78d6; --pt: #eb6834; --fr: #1baf7a; --ru: #eda100; --hy: #e87ba4;
-  --accent-soft: #eef3fa;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --surface: #1a1a19; --page: #0d0d0d;
-    --ink: #ffffff; --ink-2: #c3c2b7; --muted: #898781;
-    --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
-    --es: #3987e5; --pt: #d95926; --fr: #199e70; --ru: #c98500; --hy: #d55181;
-    --accent-soft: #1d232b;
-  }
 }
 * { box-sizing: border-box; }
 body {
   margin: 0; background: var(--page); color: var(--ink);
   font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-main { max-width: 900px; margin: 0 auto; padding: 40px 24px 80px; }
+main { max-width: 720px; margin: 0 auto; padding: 28px 20px 56px; }
 h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.02em; }
-h2 { font-size: 21px; margin: 48px 0 10px; letter-spacing: -0.01em; }
-h3 { font-size: 16px; margin: 26px 0 8px; }
+h2 { font-size: 20px; margin: 36px 0 8px; letter-spacing: -0.01em; }
 p { margin: 10px 0; }
-.sub { color: var(--ink-2); font-size: 15px; margin-bottom: 26px; }
-.origin-line { color: var(--muted); font-size: 13px; margin: -18px 0 26px; }
-.card {
-  background: var(--surface); border: 1px solid var(--ring); border-radius: 12px;
-  padding: 18px 20px; margin: 16px 0;
-}
-.verdict { border-left: 4px solid var(--fr); }
-.verdict ol { margin: 8px 0 4px; padding-left: 22px; }
-.verdict li { margin: 7px 0; }
-.langchip { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: baseline; }
-.small { font-size: 13.5px; color: var(--ink-2); }
-.xsmall { font-size: 12.5px; color: var(--muted); }
-figure { margin: 20px 0; }
+a { color: var(--link); }
+.sub { color: var(--ink-2); font-size: 15px; margin: 0 0 4px; }
+.origin-line { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+ol.rank { margin: 10px 0; padding-left: 22px; }
+ol.rank li { margin: 8px 0; }
+ul.flat { margin: 10px 0; padding-left: 20px; }
+ul.flat li { margin: 8px 0; }
+.chip { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; }
+figure { margin: 24px 0 0; }
 figcaption { font-size: 13.5px; color: var(--ink-2); margin-top: 6px; }
-.chart-wrap { overflow-x: auto; }
-svg text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
-table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 12px 0; }
-th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--grid); font-variant-numeric: tabular-nums; }
-th { color: var(--ink-2); font-weight: 600; }
-th:first-child, td:first-child { text-align: left; }
-.table-wrap { overflow-x: auto; }
-code, .mono { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; }
-details { margin: 12px 0; background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 10px 16px; }
-summary { cursor: pointer; font-weight: 600; }
-blockquote.passage {
-  margin: 10px 0; padding: 10px 14px; background: var(--page);
-  border-left: 3px solid var(--axis); border-radius: 6px; font-size: 14.5px;
-}
-.passage .meta { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
-#tooltip {
-  position: fixed; pointer-events: none; z-index: 10; display: none;
-  background: var(--surface); color: var(--ink); border: 1px solid var(--ring);
-  border-radius: 8px; padding: 6px 10px; font-size: 13px;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.18); max-width: 260px;
-}
-ul.flat { padding-left: 20px; } ul.flat li { margin: 6px 0; }
-.grid2 { display: grid; grid-template-columns: 1fr; gap: 4px 24px; }
-@media (min-width: 760px) { .grid2 { grid-template-columns: 1fr 1fr; } }
-a { color: var(--es); }
-.footer { margin-top: 56px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--grid); padding-top: 14px; }
+#c-index svg { display: block; width: 100%; height: auto; }
+svg text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink-2); font-size: 12.5px; }
+svg text.ax { fill: var(--muted); font-size: 11.5px; }
+svg text.lab { fill: var(--ink); font-size: 13px; }
+svg text.val { fill: var(--ink); font-weight: 600; }
+.footer { margin-top: 40px; font-size: 14px; border-top: 1px solid var(--grid); padding-top: 14px; }
 </style>
 </head>
 <body>
-<div id="tooltip"></div>
 <main>
 
+<nav class="home-link" style="font:14px/1.4 system-ui,-apple-system,sans-serif;margin:0 0 12px"><a href="https://nschaumann.com/" style="color:#1F4E79;text-decoration:none">← Nathan Schaumann · all projects</a></nav>
+
 <h1>Which language says the most, fastest?</h1>
-<p class="sub">A relative spoken information-rate study of Spanish, Portuguese, French, Russian, and Armenian.
-A data-mining study · August 2026 · Spanish = reference (1.00)</p>
+<p class="sub">A relative spoken information-rate study of Spanish, Portuguese, French, Russian and Armenian.</p>
 <p class="origin-line" id="origin-line">Run inside my private study app in August 2026; published here as a standalone copy on 29 September 2026.</p>
 
-<div class="card verdict">
-<p><strong>The ranked answer, using measured speech rates</strong> (real narrations of identical content in all five languages):</p>
-<ol>
-  <li><span class="langchip" style="background:var(--fr)"></span><strong>French - fastest, ~1.22× Spanish.</strong> It needs slightly <em>more</em> words than Spanish for the same meaning (+2%), but its words are far shorter (1.5 syllables per word vs 2.0) and it is spoken at the highest words-per-minute by a wide margin.</li>
-  <li><span class="langchip" style="background:var(--es)"></span><strong>Spanish - the reference, 1.00.</strong> Middle of the pack on both words needed and speaking speed.</li>
-  <li><span class="langchip" style="background:var(--hy)"></span><strong>Armenian - ~1.02×, statistical tie with Spanish.</strong> The most compact of the five (24% fewer words for the same meaning); a moderate speaking rate cancels that advantage almost exactly.</li>
-  <li><span class="langchip" style="background:var(--ru)"></span><strong>Russian - ~0.89×.</strong> Very compact (21% fewer words), but the slowest words-per-minute of the five.</li>
-  <li><span class="langchip" style="background:var(--pt)"></span><strong>Portuguese - ~0.85×, slowest.</strong> Nearly as wordy as Spanish yet spoken ~19% slower.</li>
+<h2>The answer</h2>
+<p>How much meaning each language delivers per minute of speech, compared with Spanish (1.00), using measured speech rates:</p>
+<ol class="rank">
+  <li><span class="chip" style="background:var(--fr)" aria-hidden="true"></span><strong>French, ~1.22.</strong> It needs slightly more words than Spanish, but they are much shorter (1.5 syllables per word against 2.0) and spoken fast.</li>
+  <li><span class="chip" style="background:var(--hy)" aria-hidden="true"></span><strong>Armenian, ~1.02.</strong> A tie with Spanish: the fewest words for the same meaning (24% fewer), at a moderate speed.</li>
+  <li><span class="chip" style="background:var(--es)" aria-hidden="true"></span><strong>Spanish, 1.00.</strong> The reference.</li>
+  <li><span class="chip" style="background:var(--ru)" aria-hidden="true"></span><strong>Russian, ~0.89.</strong> Compact (21% fewer words), but the slowest speech of the five.</li>
+  <li><span class="chip" style="background:var(--pt)" aria-hidden="true"></span><strong>Portuguese, ~0.85.</strong> About as wordy as Spanish, spoken ~19% slower.</li>
 </ol>
-<p class="small">Under the provisional speech rates (rough starting guesses assumed before measuring anything), the order changes: Portuguese jumps above Spanish. That hinges entirely on a pt&nbsp;=&nbsp;146&nbsp;wpm guess, which both our audio measurement (129) and the published literature (113–129) contradict. Details in the sensitivity section.</p>
-</div>
 
-<p><strong>What this measures.</strong> Take a fixed piece of meaning. Each language needs a certain number of words to express it, and speakers of each language produce words at a certain rate. Divide one by the other and you get how long it takes to <em>say</em> that meaning. The index below is Spanish's speaking time divided by each language's speaking time: above 1.00 means "delivers the same meaning faster than Spanish."</p>
-<p class="small">This is a <strong>relative, time-to-speak index for these five languages only</strong>. It is not the entropy-based bits-per-second of Coupé et&nbsp;al. 2019, and no number here is comparable to "39 bits/second."</p>
-
-<h2>The headline result</h2>
 <figure>
-  <div class="chart-wrap" id="c-index"></div>
-  <figcaption>Information-rate index (Spanish = 1.00), all 162 passages, 95% confidence intervals from bootstrap resampling. Left: speech rates measured from audio narrations (this study). Right: the provisional rates (rough starting guesses). Word counts are identical in both panels; only the wpm inputs differ.</figcaption>
+  <div id="c-index"></div>
+  <figcaption>Information-rate index (Spanish = 1.00), all 162 passages. Lines show 95% confidence intervals.</figcaption>
 </figure>
 
-<h2>The two ingredients, separately</h2>
-
-<h3>1 · How many words does the same meaning take?</h3>
-<p>162 meaning-matched passage sets: 125 passages authored in five non-target languages (English, Mandarin, Finnish, Japanese, Turkish) and translated into all five targets, plus 37 sections of genuinely human-translated parallel text (the Universal Declaration of Human Rights and Mark 1–6).</p>
-<figure>
-  <div class="chart-wrap" id="c-verbosity"></div>
-  <figcaption>Words needed for the same meaning, relative to Spanish. Bars: all 162 items with 95% CI. Filled dot: generated-and-translated set (n=125). Open dot: human-translated set (n=37). The human-translated set runs slightly higher for Russian and Armenian - human translations tend toward extra explicitness - but the ordering never changes.</figcaption>
-</figure>
-
-<h3>2 · How fast are words actually spoken?</h3>
-<p>Our primary empirical source: complete audio-Bible narrations by native speakers on archive.org. Same six chapters (Mark 1–6) in every language, chapter durations from archive metadata, word counts from the exact translation each narrator reads. One method, five languages.</p>
-<figure>
-  <div class="chart-wrap" id="c-wpm"></div>
-  <figcaption>Words per minute by source. Circles: measured from audio narrations (this study). Diamonds: the provisional starting guesses. Rings: derived from Bradlow's 2019 read-speech lab corpus (same corpus for es/pt/ru; not available for fr/hy). Published lab figures for French and Spanish exist only in a separate study (Pellegrino 2011) whose faster absolute level isn't comparable; see the sensitivity table.</figcaption>
-</figure>
-
-<h2>The purest measurement: total time to narrate identical content</h2>
-<p>For the six audio chapters we don't need word counts or rates at all: the content is fixed, so elapsed time <em>is</em> the measurement. Whoever finishes sooner transfers meaning faster.</p>
-<figure>
-  <div class="chart-wrap" id="c-duration"></div>
-  <figcaption>Total narration time for Mark 1–6. Duration ratios give an independent info-rate index: French 1.13, Spanish 1.00, Armenian 0.88, Russian 0.87, Portuguese 0.85 - the same ordering as the word-count method. (Caveats: one narrator per language, and the Armenian/Russian Bible translations run more verbose than those languages' typical modern prose, which depresses their ratios here.)</figcaption>
-</figure>
-
-<h2>Why French wins (and why the "words" unit flatters it)</h2>
-<p>French is not compact in words - it needs slightly more of them than Spanish. It wins because French <em>words are short</em>: 1.52 syllables per word in this corpus, versus 1.98 (Spanish), 2.04 (Portuguese), 2.26 (Armenian), 2.42 (Russian). Counted in syllables instead of words, French needs <span class="mono" id="fr-syl-vs"></span> of Spanish's syllable budget - the fewest of all five. Both units agree French is fastest; they disagree about <em>how</em>: short words spoken fast, versus few long words spoken slower.</p>
-<p class="small">Cross-check that made us trust the audio: the French-to-Spanish <em>syllable-rate</em> ratio in our narrations (4.54/4.82&nbsp;=&nbsp;0.94) nearly matches the published lab ratio (7.18/7.82&nbsp;=&nbsp;0.92, Pellegrino et&nbsp;al. 2011) even though the absolute levels differ hugely - narration is slow, lab reading is fast, but the languages hold their relative positions.</p>
-
-<h2>Did the method hold up? The direction-bias control</h2>
-<p>Translations tend to come out longer and more explicit than native text, so no passage was ever sourced in one of the five target languages, and the five source languages were chosen from five unrelated families (Germanic, Sinitic, Uralic, Japonic, Turkic). If source-language structure were leaking into the numbers, the columns below would disagree with each other. They don't: each target language's verbosity is stable to within about ±3% across all five source families.</p>
-<figure>
-  <div class="chart-wrap" id="c-stability"></div>
-  <figcaption>Verbosity vs Spanish, computed separately per source language. Filled dots: the five generated sources. Open dots: the two human-translated corpora (UDHR, Bible) - slightly higher for Russian/Armenian, the expected human-translationese effect, and Armenian's Bible point reflects a notably verbose Armenian translation of scripture.</figcaption>
-</figure>
-<div class="table-wrap" id="t-stability"></div>
-
-<h2>Sensitivity: how much do the answers move?</h2>
-<p>The verbosity side of the equation is solid (tight CIs, source-stable). The speech-rate side is where uncertainty lives, so here is the index under every rate set we have:</p>
-<div class="table-wrap" id="t-sensitivity"></div>
-<ul class="flat small">
-  <li><strong>Portuguese is the one real disagreement.</strong> The provisional figure (146 wpm, same as Spanish) makes pt rank above es. Every measured source says Portuguese is slower than Spanish: our audio (129 vs 159), Bradlow's lab corpus (138 vs 157 derived), and the published clinical norms (113–129 wpm). We conclude pt&nbsp;146 is too high and the measured ranking (pt last) is the defensible one.</li>
-  <li><strong>France-vs-Spain ordering is robust:</strong> French comes out fastest under every rate set, both units (words and syllables), and the direct duration measurement.</li>
-  <li><strong>Armenian vs Spanish is genuinely close:</strong> 1.02–1.11 depending on rate set - call it a tie or a slight Armenian edge; the data cannot separate them confidently.</li>
-  <li><strong>Word-rule sensitivity:</strong> counting French clitics (l', qu', d') as separate words raises French verbosity from 1.02 to 1.08 and lowers its index by ~5%; French stays fastest. No other language moves.</li>
-</ul>
-
-<h2>Where every number comes from</h2>
-<div class="grid2 small">
-<div>
-<h3>Meaning-matched text (word counts)</h3>
+<h2>How it works</h2>
 <ul class="flat">
-<li><strong>Set A (n=125):</strong> 25 passages per source language (en, zh, fi, ja, tr): 10 Wikipedia excerpts (article list in <span class="mono">data/passages.csv</span>) + 15 natively authored (dialogue, casual, technical, narrative, news). Translated into es/pt/fr/ru/hy by Claude Sonnet 5, instructed for faithful idiomatic translation, direct from source (no English pivot).</li>
-<li><strong>Set B (n=37):</strong> UDHR (official translations, unicode.org archive) preamble + 30 articles; Mark 1–6 in named translations (ebible.org, wordproject.org, studybible.info). All human translations. Only word and syllable counts are shipped, not these texts.</li>
+  <li><strong>Words needed.</strong> I matched 162 passages with the same meaning in all five languages: 125 translated from five unrelated source languages, and 37 human-translated sections of the Universal Declaration of Human Rights and Mark 1-6.</li>
+  <li><strong>Speed.</strong> Words per minute, measured from audio narrations of Mark 1-6 in each language.</li>
+  <li><strong>Index.</strong> Spanish's speaking time divided by each language's. Above 1.00 means the same meaning is said faster than in Spanish.</li>
+  <li><strong>Cross-check.</strong> Simply timing the identical narrations gives nearly the same order. Only Armenian moves, to below Spanish.</li>
 </ul>
-</div>
-<div>
-<h3>Speech rates</h3>
+
+<h2>Limitations</h2>
 <ul class="flat">
-<li><strong>Audio (primary):</strong> archive.org audio Bibles (beblia.com uploads), per-chapter durations from the metadata API; texts of the matching translation. es: Reina-Valera (text: 1909 predecessor, approximate pairing); pt: Almeida ARC; fr: Darby; ru: Synodal; hy: Eastern Armenian (edition unconfirmed).</li>
-<li><strong>Literature:</strong> Pellegrino/Coupé/Marsico 2011 (es, fr); Bradlow 2019 ALLSSTAR (es, pt, ru); Stepanova 2011 ORD corpus (ru); CoDAS 2014 (pt BR/EP wpm). Armenian: <em>no usable published figure exists</em> - the only number found is one slow clinical-audiometry speaker, which we excluded.</li>
-</ul>
-</div>
-</div>
-<p class="small"><strong>Counting rule</strong> (identical for all five languages): normalize Unicode, split on whitespace, strip surrounding punctuation, count tokens that contain a letter or digit. Apostrophes and hyphens never split a token ("l'eau" = 1 word, "dámelo" = 1 word). The clitic-splitting variant is reported above. Syllables: per-language vowel-nucleus counting (French mute-e dropped; Armenian misses unwritten schwas, an undercount that makes hy's syllable numbers conservative).</p>
-
-<h2>See the raw material</h2>
-<p class="small">Two of the 125 passages, with all five translations, word counts, and speaking-time estimates at the measured rates. The repository ships derived counts only, not the full texts (see the note at the bottom).</p>
-<div id="samples"></div>
-
-<h2>Full numbers</h2>
-<div class="table-wrap" id="t-full"></div>
-
-<h2 id="qc-h">Translation-quality audit</h2>
-<div id="qc"><p>An independent audit re-graded a stratified sample - 15 passages (one Wikipedia, one dialogue, one technical per source language) × all 5 targets = 75 translation pairs - against their sources, instructed to be a harsh, skeptical grader looking for exactly the failure modes that would bias this study: omissions, padding, unnatural literalism, register mismatch.</p>
-<ul class="flat small">
-<li><strong>70 of 75 pairs fully clean</strong>: no omissions, no additions, native-like phrasing, correct register.</li>
-<li><strong>5 minor, isolated, non-recurring issues</strong>: one odd word choice (Armenian), three small explanatory glosses of a few words each (Russian ×2, Armenian ×1), one flattened nuance (Russian). Nothing rated major.</li>
-<li><strong>Verdict: no systematic per-language padding or compression.</strong> The length differences between languages are properties of the languages themselves (French's articles and function words; Russian and Armenian packing grammar into word endings) - which is precisely what this study set out to measure. The few added glosses sit in Russian/Armenian, so if anything their measured compactness is slightly conservative.</li>
-<li>Full item-by-item ratings: <span class="mono">data/qc/qc.json</span> and <span class="mono">data/qc/qc-summary.md</span>.</li>
-</ul></div>
-
-<h2>Honest limitations</h2>
-<ul class="flat">
-  <li><strong>Machine translation.</strong> Set A's translations were produced by an LLM (Claude Sonnet 5), and machine translation can systematically pad or compress. Mitigations: the human-translated Set B shows the same ordering (Russian/Armenian slightly less compact there - so if anything, Set A may overstate their compactness by a few percent); and an independent 75-item quality audit (above) checked for omissions, additions, and unnatural literalism.</li>
-  <li><strong>One narrator per language.</strong> The audio rates come from one recording project; individual narrator tempo is confounded with language rate. The direction of the cross-checks (Bradlow lab ratios, published Portuguese norms, Pellegrino's fr/es ratio) supports the audio ordering, but absolute wpm values should be read as "deliberate narration" rates, not conversational ones.</li>
-  <li><strong>Bible register.</strong> The duration measurement uses scripture, an unusually formal register, in translations of varying age (Russian's is from 1876, and the Armenian and Russian versions run verbose relative to modern prose). This depresses ru/hy in the duration index relative to the Set-A-based index.</li>
-  <li><strong>Words are a coarse unit.</strong> What counts as "one word" is an orthographic convention that differs by language (French clitics attach with apostrophes; Russian and Armenian pack grammar into suffixes). We report the clitic-split variant and a syllable-based recount so the reader can see exactly how much the unit choice matters.</li>
-  <li><strong>Armenian speech rate has no literature anchor.</strong> Our audio measurement (122 wpm; 3.86 syll/sec) is, as far as we could determine, the only empirical Armenian figure in this study's scope - it cannot be cross-checked against published values because none exist. Treat the Armenian rate as single-source.</li>
-  <li><strong>Meaning drift.</strong> Any translation-based design measures "translations of the same meaning," not "the same meaning" in some pure sense; small drifts are inevitable. The per-source stability (±3%) bounds how much this can be moving the relative numbers.</li>
-  <li><strong>Spanish audio text pairing is approximate.</strong> The narration reads Reina-Valera 1960 (copyrighted); word counts use its direct 1909 predecessor. Spot comparison suggests the wording difference is small, but Spanish's wpm carries a bit of extra uncertainty. Duration ratios are unaffected.</li>
-  <li><strong>Chapter-intro overhead.</strong> Archive durations may include a spoken "chapter N" announcement (a few seconds per chapter, similar across languages); we could not verify without listening to the audio, which the pipeline did not do.</li>
+  <li>One narrator per language, reading scripture. The speeds are a deliberate narration pace, not conversation.</li>
+  <li>The 125 passages were machine-translated. An audit of 75 pairs found no systematic padding.</li>
+  <li>Armenian and Spanish are too close to call.</li>
+  <li>This is a relative index for these five languages, not bits per second.</li>
 </ul>
 
-<div class="footer">
-<p>Reproducibility: <span class="mono">scripts/analyze.py</span> recomputes every figure in this report from the derived counts in <span class="mono">data/</span> (per-passage word and syllable counts, per-chapter narration seconds and word counts, published-literature citations). No source passages, translations or scripture texts are redistributed, and no audio was downloaded: durations came from public archive metadata. The report page is rebuilt from <span class="mono">results/report-data.json</span> by <span class="mono">scripts/build_report.py</span>.</p>
-<p>Passages were authored and translated with Claude Sonnet 5, and the analysis code was written with Claude. Wikipedia excerpts (CC&nbsp;BY-SA) and scripture texts (freely licensed or public domain) were used only to produce counts. Code: MIT. Derived data: CC&nbsp;BY&nbsp;4.0.</p>
-</div>
+<p class="footer">Full method, data, sources and code: <a href="https://github.com/nathanschaumann/spoken-information-rate">github.com/nathanschaumann/spoken-information-rate</a></p>
 
 </main>
 <script id="data" type="application/json">{
@@ -1121,271 +999,56 @@ A data-mining study · August 2026 · Spanish = reference (1.00)</p>
   }
  ]
 }</script>
+
 <script>
 const D = JSON.parse(document.getElementById('data').textContent);
 const LANGS = ['es','pt','fr','ru','hy'];
 const NAME = {es:'Spanish', pt:'Portuguese', fr:'French', ru:'Russian', hy:'Armenian'};
-const css = getComputedStyle(document.documentElement);
-const COL = {}; LANGS.forEach(l => COL[l] = css.getPropertyValue('--'+l).trim());
-const INK = () => css.getPropertyValue('--ink').trim();
-const INK2 = () => css.getPropertyValue('--ink-2').trim();
-const MUT = () => css.getPropertyValue('--muted').trim();
-const GRID = () => css.getPropertyValue('--grid').trim();
-const AXIS = () => css.getPropertyValue('--axis').trim();
-const SURF = () => css.getPropertyValue('--surface').trim();
 
-const tip = document.getElementById('tooltip');
-function showTip(ev, html){ tip.innerHTML = html; tip.style.display='block'; moveTip(ev); }
-function moveTip(ev){ const pad=14; let x=ev.clientX+pad, y=ev.clientY+pad;
-  const r=tip.getBoundingClientRect();
-  if(x+r.width>innerWidth-8) x=ev.clientX-r.width-pad;
-  if(y+r.height>innerHeight-8) y=ev.clientY-r.height-pad;
-  tip.style.left=x+'px'; tip.style.top=y+'px'; }
-function hideTip(){ tip.style.display='none'; }
-
-function svgEl(tag, attrs){ const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
-  for(const k in attrs) e.setAttribute(k, attrs[k]); return e; }
-function txt(svg,x,y,s,attrs){ const t=svgEl('text',Object.assign({x,y,fill:INK2(),'font-size':12.5},attrs||{}));
-  t.textContent=s; svg.appendChild(t); return t; }
-
-// Generic horizontal bar panel with CI whiskers + reference line
-function barPanel(svg, x0, y0, w, rows, opts){
-  const rh = opts.rowH||40, bh = opts.barH||18;
-  const dom = opts.dom, sc = v => x0 + (v-dom[0])/(dom[1]-dom[0])*w;
-  // gridlines + axis labels
-  for(const g of opts.ticks){
-    const gx = sc(g);
-    svg.appendChild(svgEl('line',{x1:gx,y1:y0-6,x2:gx,y2:y0+rows.length*rh,stroke:GRID(),'stroke-width':1}));
-    txt(svg, gx, y0+rows.length*rh+16, opts.fmt(g), {'text-anchor':'middle','font-size':11.5,fill:MUT()});
-  }
-  if(opts.ref!=null){
-    const rx=sc(opts.ref);
-    svg.appendChild(svgEl('line',{x1:rx,y1:y0-6,x2:rx,y2:y0+rows.length*rh,stroke:AXIS(),'stroke-width':1.5,'stroke-dasharray':'4 3'}));
-  }
-  rows.forEach((r,i)=>{
-    const cy = y0 + i*rh + rh/2;
-    const bx0 = sc(Math.min(opts.barFrom!=null?opts.barFrom:dom[0], r.v));
-    const bx1 = sc(Math.max(opts.barFrom!=null?opts.barFrom:dom[0], r.v));
-    const bar = svgEl('rect',{x:bx0,y:cy-bh/2,width:Math.max(bx1-bx0,1),height:bh,fill:COL[r.lang],rx:4});
-    bar.addEventListener('mousemove',ev=>{showTip(ev,r.tip);moveTip(ev)});
-    bar.addEventListener('mouseleave',hideTip);
-    svg.appendChild(bar);
-    if(r.lo!=null){
-      svg.appendChild(svgEl('line',{x1:sc(r.lo),y1:cy,x2:sc(r.hi),y2:cy,stroke:INK(),'stroke-width':1.6}));
-      svg.appendChild(svgEl('line',{x1:sc(r.lo),y1:cy-4,x2:sc(r.lo),y2:cy+4,stroke:INK(),'stroke-width':1.6}));
-      svg.appendChild(svgEl('line',{x1:sc(r.hi),y1:cy-4,x2:sc(r.hi),y2:cy+4,stroke:INK(),'stroke-width':1.6}));
-    }
-    txt(svg, x0-8, cy+4, NAME[r.lang], {'text-anchor':'end','font-size':13,fill:INK()});
-    let vx = Math.max(bx1, r.hi!=null?sc(r.hi):bx1);
-    if(r.marks) for(const m of r.marks) vx = Math.max(vx, sc(m.v)+6);
-    vx += 8;
-    txt(svg, vx, cy+4, opts.fmt(r.v), {'font-size':12.5,fill:INK(),'font-weight':600});
-    if(r.marks) for(const m of r.marks){
-      const mx=sc(m.v);
-      const dot = m.open
-        ? svgEl('circle',{cx:mx,cy:cy,r:4.4,fill:SURF(),stroke:INK(),'stroke-width':1.6})
-        : svgEl('circle',{cx:mx,cy:cy,r:4.2,fill:INK()});
-      dot.addEventListener('mousemove',ev=>{showTip(ev,m.tip);moveTip(ev)});
-      dot.addEventListener('mouseleave',hideTip);
-      svg.appendChild(dot);
-    }
-  });
-  if(opts.title) txt(svg, x0+w/2, y0-14, opts.title, {'text-anchor':'middle','font-size':13.5,fill:INK(),'font-weight':600});
+function el(tag, attrs, text){
+  const e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  return e;
 }
 
-// C1: index under two scenarios, side by side, sorted by audio index
-(function(){
-  const order = LANGS.slice().sort((a,b)=>D.index.audio_bible.combined[b].m - D.index.audio_bible.combined[a].m);
-  const W=880,H=270, panelW=300, LX1=95, LX2=95+panelW+150;
-  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',style:'min-width:760px'});
-  const mk = scen => order.map(l=>{
-    const e=D.index[scen].combined[l];
-    return {lang:l, v:e.m, lo:e.lo, hi:e.hi,
-      tip:`<b>${NAME[l]}</b><br>index ${e.m.toFixed(2)}× Spanish<br>95% CI ${e.lo.toFixed(2)}–${e.hi.toFixed(2)}<br>(${scen==='provisional'?'provisional wpm':'measured audio wpm'})`};
+// Information-rate index (measured speech rates), one bar per language, sorted fastest first.
+function drawIndex(){
+  const host = document.getElementById('c-index');
+  host.textContent = '';
+  const W = Math.max(host.clientWidth, 280);
+  const LX = 84, RIGHT = 56, ROW = 40, BAR = 18, TOP = 34;
+  const PW = W - LX - RIGHT, dom = [0.7, 1.4];
+  const sc = v => LX + (v - dom[0]) / (dom[1] - dom[0]) * PW;
+  const H = TOP + LANGS.length * ROW + 26;
+  const rows = LANGS.slice().sort((a, b) => D.index.audio_bible.combined[b].m - D.index.audio_bible.combined[a].m);
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img',
+    'aria-label': 'Information-rate index versus Spanish: ' + rows.map(l => NAME[l] + ' ' + D.index.audio_bible.combined[l].m.toFixed(2)).join(', ')});
+  const fmt = v => v.toFixed(2) + '×';
+  for (const g of [0.8, 1.0, 1.2, 1.4]){
+    svg.appendChild(el('line', {x1: sc(g), y1: TOP - 6, x2: sc(g), y2: TOP + rows.length * ROW, stroke: 'var(--grid)'}));
+    svg.appendChild(el('text', {x: sc(g), y: TOP + rows.length * ROW + 16, 'text-anchor': 'middle', class: 'ax'}, fmt(g)));
+  }
+  svg.appendChild(el('line', {x1: sc(1), y1: TOP - 6, x2: sc(1), y2: TOP + rows.length * ROW,
+    stroke: 'var(--axis)', 'stroke-width': 1.5, 'stroke-dasharray': '4 3'}));
+  svg.appendChild(el('text', {x: sc(1), y: TOP - 14, 'text-anchor': 'middle', class: 'ax'}, 'Spanish = 1.00'));
+  rows.forEach((l, i) => {
+    const e = D.index.audio_bible.combined[l], cy = TOP + i * ROW + ROW / 2;
+    const bar = el('rect', {x: sc(dom[0]), y: cy - BAR / 2, width: Math.max(sc(e.m) - sc(dom[0]), 1), height: BAR, rx: 4,
+      style: `fill:var(--${l})`});
+    bar.appendChild(el('title', {}, `${NAME[l]}: ${e.m.toFixed(2)}× Spanish, 95% CI ${e.lo.toFixed(2)} to ${e.hi.toFixed(2)}`));
+    svg.appendChild(bar);
+    for (const [x1, y1, x2, y2] of [[e.lo, cy, e.hi, cy], [e.lo, cy - 4, e.lo, cy + 4], [e.hi, cy - 4, e.hi, cy + 4]])
+      svg.appendChild(el('line', {x1: sc(x1), y1, x2: sc(x2), y2, stroke: 'var(--ink)', 'stroke-width': 1.6}));
+    svg.appendChild(el('text', {x: LX - 8, y: cy + 4, 'text-anchor': 'end', class: 'lab'}, NAME[l]));
+    svg.appendChild(el('text', {x: Math.max(sc(e.m), sc(e.hi)) + 8, y: cy + 4, class: 'val'}, fmt(e.m)));
   });
-  barPanel(svg, LX1, 40, panelW, mk('audio_bible'),
-    {dom:[0.7,1.4], ticks:[0.8,1.0,1.2,1.4], ref:1.0, fmt:v=>v.toFixed(2)+'×', barFrom:0.7, title:'Measured speech rates (audio)'});
-  barPanel(svg, LX2, 40, panelW, mk('provisional'),
-    {dom:[0.7,1.4], ticks:[0.8,1.0,1.2,1.4], ref:1.0, fmt:v=>v.toFixed(2)+'×', barFrom:0.7, title:'Provisional speech rates (guesses)'});
-  document.getElementById('c-index').appendChild(svg);
-})();
+  host.appendChild(svg);
+}
 
-// C2: verbosity bars + A/B dots
-(function(){
-  const order = LANGS.slice().sort((a,b)=>D.verbosity.combined[a].m - D.verbosity.combined[b].m);
-  const W=880,H=300,LX=95,PW=640;
-  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',style:'min-width:700px'});
-  const rows = order.map(l=>{
-    const c=D.verbosity.combined[l], a=D.verbosity.A[l], b=D.verbosity.B[l];
-    return {lang:l, v:c.m, lo:c.lo, hi:c.hi,
-      tip:`<b>${NAME[l]}</b><br>${(c.m*100).toFixed(1)} words per 100 Spanish words<br>95% CI ${c.lo.toFixed(3)}–${c.hi.toFixed(3)}`,
-      marks:[
-        {v:a.m, open:false, tip:`<b>${NAME[l]}</b> · generated set (n=${D.n.A})<br>${a.m.toFixed(3)}`},
-        {v:b.m, open:true, tip:`<b>${NAME[l]}</b> · human-translated set (n=${D.n.B})<br>${b.m.toFixed(3)}`}
-      ]};
-  });
-  barPanel(svg, LX, 34, PW, rows,
-    {dom:[0.6,1.12], ticks:[0.7,0.8,0.9,1.0,1.1], ref:1.0, fmt:v=>v.toFixed(2), barFrom:0.6});
-  txt(svg, LX, H-10, '● generated set    ○ human-translated set    (bar = all 162, with 95% CI)', {'font-size':12,fill:MUT()});
-  document.getElementById('c-verbosity').appendChild(svg);
-})();
-
-// C3: wpm dot plot
-(function(){
-  const order = LANGS.slice().sort((a,b)=>(D.wpm.audio_bible[b]||0)-(D.wpm.audio_bible[a]||0));
-  const W=880,H=300,LX=95,PW=640,RH=40,Y0=30;
-  const dom=[90,220], sc=v=>LX+(v-dom[0])/(dom[1]-dom[0])*PW;
-  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',style:'min-width:700px'});
-  for(const g of [100,120,140,160,180,200,220]){
-    svg.appendChild(svgEl('line',{x1:sc(g),y1:Y0-6,x2:sc(g),y2:Y0+order.length*RH,stroke:GRID()}));
-    txt(svg, sc(g), Y0+order.length*RH+16, g, {'text-anchor':'middle','font-size':11.5,fill:MUT()});
-  }
-  txt(svg, LX+PW/2, Y0+order.length*RH+34, 'words per minute', {'text-anchor':'middle','font-size':12,fill:MUT()});
-  order.forEach((l,i)=>{
-    const cy=Y0+i*RH+RH/2;
-    txt(svg, LX-8, cy+4, NAME[l], {'text-anchor':'end','font-size':13,fill:INK()});
-    svg.appendChild(svgEl('line',{x1:LX,y1:cy,x2:LX+PW,y2:cy,stroke:GRID(),'stroke-width':0.6}));
-    const put=(v,shape,tipTxt)=>{
-      if(v==null) return;
-      let m;
-      if(shape==='circle') m=svgEl('circle',{cx:sc(v),cy,r:6,fill:COL[l],stroke:SURF(),'stroke-width':2});
-      else if(shape==='ring') m=svgEl('circle',{cx:sc(v),cy,r:5.4,fill:'none',stroke:COL[l],'stroke-width':2.4});
-      else { const s=6.4; m=svgEl('path',{d:`M ${sc(v)} ${cy-s} L ${sc(v)+s} ${cy} L ${sc(v)} ${cy+s} L ${sc(v)-s} ${cy} Z`,fill:'none',stroke:COL[l],'stroke-width':2.2}); }
-      m.addEventListener('mousemove',ev=>{showTip(ev,tipTxt);moveTip(ev)});
-      m.addEventListener('mouseleave',hideTip);
-      svg.appendChild(m);
-    };
-    put(D.wpm.audio_bible[l],'circle',`<b>${NAME[l]}</b><br>${D.wpm.audio_bible[l]} wpm - measured (audio narration)`);
-    put(D.wpm.provisional[l],'diamond',`<b>${NAME[l]}</b><br>${D.wpm.provisional[l]} wpm - provisional starting guess`);
-    put(D.wpm.literature_bradlow[l],'ring',`<b>${NAME[l]}</b><br>${D.wpm.literature_bradlow[l]} wpm - derived from Bradlow 2019 lab read speech`);
-    const v=D.wpm.audio_bible[l];
-    txt(svg, sc(v), cy-12, v, {'text-anchor':'middle','font-size':12,fill:INK(),'font-weight':600});
-  });
-  txt(svg, LX, H-8, '● measured (audio)    ◇ provisional guess    ○ Bradlow 2019 (derived)', {'font-size':12,fill:MUT()});
-  document.getElementById('c-wpm').appendChild(svg);
-})();
-
-// C5: duration bars
-(function(){
-  const tot={}; LANGS.forEach(l=>{tot[l]=0; for(const ch in D.audio_chapters[l]) tot[l]+=D.audio_chapters[l][ch].sec;});
-  const order = LANGS.slice().sort((a,b)=>tot[a]-tot[b]);
-  const W=880,H=285,LX=95,PW=620;
-  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',style:'min-width:700px'});
-  const fmt=s=>{const m=Math.floor(s/60),ss=Math.round(s%60);return m+':'+String(ss).padStart(2,'0');};
-  const rows=order.map(l=>({lang:l, v:tot[l], lo:null, hi:null,
-    tip:`<b>${NAME[l]}</b><br>${fmt(tot[l])} to narrate Mark 1–6<br>index vs Spanish: ${D.duration_index[l].toFixed(2)}`}));
-  barPanel(svg, LX, 30, PW, rows, {dom:[0,2300], ticks:[0,600,1200,1800], ref:null, fmt:v=>fmt(v), barFrom:0});
-  txt(svg, LX+PW/2, H-12, 'total narration time, minutes:seconds (shorter = faster meaning transfer)', {'text-anchor':'middle','font-size':12,fill:MUT()});
-  document.getElementById('c-duration').appendChild(svg);
-})();
-
-// C4: per-source stability dot plot
-(function(){
-  const targets=['pt','fr','ru','hy'];
-  const srcs=['en','zh','fi','ja','tr','udhr','bible'];
-  const W=880,H=290,LX=95,PW=640,RH=46,Y0=26;
-  const dom=[0.68,1.12], sc=v=>LX+(v-dom[0])/(dom[1]-dom[0])*PW;
-  const svg=svgEl('svg',{viewBox:`0 0 ${W} ${H}`,width:'100%',style:'min-width:700px'});
-  for(const g of [0.7,0.8,0.9,1.0,1.1]){
-    svg.appendChild(svgEl('line',{x1:sc(g),y1:Y0-6,x2:sc(g),y2:Y0+targets.length*RH,stroke:GRID()}));
-    txt(svg, sc(g), Y0+targets.length*RH+16, g.toFixed(1), {'text-anchor':'middle','font-size':11.5,fill:MUT()});
-  }
-  svg.appendChild(svgEl('line',{x1:sc(1),y1:Y0-6,x2:sc(1),y2:Y0+targets.length*RH,stroke:AXIS(),'stroke-width':1.5,'stroke-dasharray':'4 3'}));
-  targets.forEach((l,i)=>{
-    const cy=Y0+i*RH+RH/2;
-    txt(svg, LX-8, cy+4, NAME[l], {'text-anchor':'end','font-size':13,fill:INK()});
-    svg.appendChild(svgEl('line',{x1:LX,y1:cy,x2:LX+PW,y2:cy,stroke:GRID(),'stroke-width':0.6}));
-    srcs.forEach(s=>{
-      const v=D.per_source_verbosity[s][l]; const human = (s==='udhr'||s==='bible');
-      const m = human ? svgEl('circle',{cx:sc(v),cy,r:5.2,fill:'none',stroke:COL[l],'stroke-width':2.2})
-                      : svgEl('circle',{cx:sc(v),cy,r:5,fill:COL[l],stroke:SURF(),'stroke-width':1.6});
-      m.addEventListener('mousemove',ev=>{showTip(ev,`<b>${NAME[l]}</b> from source <b>${s}</b><br>verbosity ${v.toFixed(3)}${human?'<br>(human-translated corpus)':''}`);moveTip(ev)});
-      m.addEventListener('mouseleave',hideTip);
-      svg.appendChild(m);
-    });
-  });
-  txt(svg, LX+PW/2, Y0+targets.length*RH+34, 'words needed vs Spanish (1.0 = same as Spanish)', {'text-anchor':'middle','font-size':12,fill:MUT()});
-  txt(svg, LX, H-8, '● one of 5 generated sources (en zh fi ja tr)    ○ human-translated corpus (UDHR, Bible)', {'font-size':12,fill:MUT()});
-  document.getElementById('c-stability').appendChild(svg);
-})();
-
-// fr syllable share
-document.getElementById('fr-syl-vs').textContent = (D.verbosity_syl.combined.fr.m*100).toFixed(0) + '%';
-
-// stability table
-(function(){
-  const srcs=['en','zh','fi','ja','tr','udhr','bible'];
-  const lab={en:'English',zh:'Mandarin',fi:'Finnish',ja:'Japanese',tr:'Turkish',udhr:'UDHR (human)',bible:'Bible (human)'};
-  let h='<table><thead><tr><th>Source language</th>'+LANGS.map(l=>`<th>${NAME[l]}</th>`).join('')+'</tr></thead><tbody>';
-  for(const s of srcs){
-    h+=`<tr><td>${lab[s]}</td>`+LANGS.map(l=>`<td>${D.per_source_verbosity[s][l].toFixed(3)}</td>`).join('')+'</tr>';
-  }
-  h+='</tbody></table>';
-  document.getElementById('t-stability').innerHTML=h;
-})();
-
-// sensitivity table
-(function(){
-  const scen=[['audio_bible','Measured audio narration (this study)'],
-              ['provisional','Provisional wpm (rough guesses)'],
-              ['literature_bradlow','Bradlow 2019 lab read speech (derived)'],
-              ['literature_pellegrino','Pellegrino 2011 lab read speech (derived)']];
-  let h='<table><thead><tr><th>Speech-rate source → index (es = 1.00)</th>'+LANGS.map(l=>`<th>${NAME[l]}</th>`).join('')+'</tr></thead><tbody>';
-  for(const [k,label] of scen){
-    h+=`<tr><td>${label}</td>`;
-    for(const l of LANGS){
-      const e=D.index[k].combined[l];
-      h+= e? `<td>${e.m.toFixed(2)}<span class="xsmall"> [${e.lo.toFixed(2)}–${e.hi.toFixed(2)}]</span></td>` : '<td class="xsmall">not in study</td>';
-    }
-    h+='</tr>';
-  }
-  h+=`<tr><td>Direct narration-duration ratio (no word counts)</td>`+LANGS.map(l=>`<td>${D.duration_index[l].toFixed(2)}</td>`).join('')+'</tr>';
-  h+='</tbody></table>';
-  document.getElementById('t-sensitivity').innerHTML=h;
-})();
-
-// full numbers table
-(function(){
-  const rows=[
-    ['Verbosity, words vs es (all 162)', l=>D.verbosity.combined[l], 3],
-    ['&nbsp;&nbsp;· generated set (n=125)', l=>D.verbosity.A[l], 3],
-    ['&nbsp;&nbsp;· human-translated set (n=37)', l=>D.verbosity.B[l], 3],
-    ['Verbosity, clitics split', l=>D.verbosity_split.combined[l], 3],
-    ['Verbosity, syllables vs es', l=>D.verbosity_syl.combined[l], 3],
-  ];
-  let h='<table><thead><tr><th></th>'+LANGS.map(l=>`<th>${NAME[l]}</th>`).join('')+'</tr></thead><tbody>';
-  for(const [label,get,dp] of rows){
-    h+=`<tr><td>${label}</td>`;
-    for(const l of LANGS){
-      const e=get(l);
-      h+=`<td>${e.m.toFixed(dp)}${e.lo!=null?`<span class="xsmall"> [${e.lo.toFixed(dp)}–${e.hi.toFixed(dp)}]</span>`:''}</td>`;
-    }
-    h+='</tr>';
-  }
-  h+=`<tr><td>Syllables per word (corpus)</td>`+LANGS.map(l=>`<td>${D.spw[l].toFixed(2)}</td>`).join('')+'</tr>';
-  h+=`<tr><td>Measured wpm (audio)</td>`+LANGS.map(l=>`<td>${D.wpm.audio_bible[l]}</td>`).join('')+'</tr>';
-  h+=`<tr><td>Measured syllables/sec (audio)</td>`+LANGS.map(l=>`<td>${D.audio_sylsec[l].toFixed(2)}</td>`).join('')+'</tr>';
-  h+='</tbody></table>';
-  document.getElementById('t-full').innerHTML=h;
-})();
-
-// samples
-(function(){
-  const wrap=document.getElementById('samples');
-  const fmt=s=>{const m=Math.floor(s/60),ss=(s%60).toFixed(0);return m>0? m+'m '+ss+'s' : ss+'s';};
-  for(const smp of D.samples){
-    const det=document.createElement('details');
-    const reg=smp.register.replace('expository-wiki','Wikipedia excerpt');
-    det.innerHTML=`<summary>${smp.id} - ${reg}</summary>
-      <blockquote class="passage">${smp.source_text.replace(/\n/g,'<br>')}
-      <div class="meta">source${smp.origin_ref?` · <a href="${smp.origin_ref}">${smp.origin_ref}</a>`:' · authored natively for this study'}</div></blockquote>`
-      + LANGS.map(l=>{
-        const t=smp.tr[l];
-        return `<blockquote class="passage"><b style="color:${COL[l]}">${NAME[l]}</b> - ${t.w} words · ~${fmt(t.sec_audio)} at measured rate<br>${t.text.replace(/\n/g,'<br>')}</blockquote>`;
-      }).join('');
-    wrap.appendChild(det);
-  }
-})();
+drawIndex();
+let resizeTimer;
+addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(drawIndex, 100); });
 </script>
 </body>
 </html>
