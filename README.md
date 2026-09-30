@@ -2,6 +2,8 @@
 
 Which language delivers the same meaning fastest in speech: Spanish, Portuguese, French, Russian or Armenian? The report is a static page (`index.html`, works on GitHub Pages) and every number in it is recomputed by `scripts/analyze.py`.
 
+Run inside my private study app in August 2026; published here as a standalone copy on 29 September 2026.
+
 ## Method, in plain words
 
 Speaking time for a fixed meaning is the number of words a language needs, divided by how many words per minute people speak it. So the study measures two things separately.
