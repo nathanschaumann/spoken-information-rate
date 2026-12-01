@@ -60,7 +60,7 @@ svg text.val { fill: var(--ink); font-weight: 600; }
 <h2>The answer</h2>
 <p>How much meaning each language delivers per minute of speech, compared with Spanish (1.00), using measured speech rates:</p>
 <ol class="rank">
-  <li><span class="chip" style="background:var(--fr)" aria-hidden="true"></span><strong>French, ~1.22.</strong> It needs slightly more words than Spanish, but they are much shorter (1.5 syllables per word against 2.0) and spoken fast.</li>
+  <li><span class="chip" style="background:var(--fr)" aria-hidden="true"></span><strong>French, ~1.22.</strong> It uses more words than Spanish, but they are shorter and spoken quicker (197 spoken wpm vs Spanish's 160).</li>
   <li><span class="chip" style="background:var(--hy)" aria-hidden="true"></span><strong>Armenian, ~1.02.</strong> A tie with Spanish: the fewest words for the same meaning (24% fewer), at a moderate speed.</li>
   <li><span class="chip" style="background:var(--es)" aria-hidden="true"></span><strong>Spanish, 1.00.</strong> The reference.</li>
   <li><span class="chip" style="background:var(--ru)" aria-hidden="true"></span><strong>Russian, ~0.89.</strong> Compact (21% fewer words), but the slowest speech of the five.</li>
@@ -75,7 +75,7 @@ svg text.val { fill: var(--ink); font-weight: 600; }
 <h2>How it works</h2>
 <ul class="flat">
   <li><strong>Words needed.</strong> I matched 162 passages with the same meaning in all five languages: 125 translated from five unrelated source languages, and 37 human-translated sections of the Universal Declaration of Human Rights and Mark 1-6.</li>
-  <li><strong>Speed.</strong> Words per minute, measured from audio narrations of Mark 1-6 in each language.</li>
+  <li><strong>Speed.</strong> Words per minute, measured from audio narrations in each language.</li>
   <li><strong>Index.</strong> Spanish's speaking time divided by each language's. Above 1.00 means the same meaning is said faster than in Spanish.</li>
   <li><strong>Cross-check.</strong> Simply timing the identical narrations gives nearly the same order. Only Armenian moves, to below Spanish.</li>
 </ul>
@@ -1030,7 +1030,6 @@ function drawIndex(){
   }
   svg.appendChild(el('line', {x1: sc(1), y1: TOP - 6, x2: sc(1), y2: TOP + rows.length * ROW,
     stroke: 'var(--axis)', 'stroke-width': 1.5, 'stroke-dasharray': '4 3'}));
-  svg.appendChild(el('text', {x: sc(1), y: TOP - 14, 'text-anchor': 'middle', class: 'ax'}, 'Spanish = 1.00'));
   rows.forEach((l, i) => {
     const e = D.index.audio_bible.combined[l], cy = TOP + i * ROW + ROW / 2;
     const bar = el('rect', {x: sc(dom[0]), y: cy - BAR / 2, width: Math.max(sc(e.m) - sc(dom[0]), 1), height: BAR, rx: 4,
