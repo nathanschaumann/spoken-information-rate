@@ -53,13 +53,17 @@ table.cmp th { white-space: normal; font-weight: 600; font-size: 13px; vertical-
 table.cmp th small { display: block; white-space: nowrap; font-weight: 400; color: var(--muted); font-size: 11.5px; }
 table.cmp th:first-child, table.cmp td:first-child { text-align: left; position: sticky; left: 0; background: var(--page); }
 table.cmp td.hl { font-weight: 600; }
+table.cmp th button { all: unset; cursor: pointer; display: block; width: 100%; }
+table.cmp th button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+table.cmp th:hover, table.cmp th.on { color: var(--link); }
+table.cmp th .arr { font-size: 10px; }
 .footer { margin-top: 40px; font-size: 14px; border-top: 1px solid var(--grid); padding-top: 14px; }
 </style>
 </head>
 <body>
 <main>
 
-<nav class="home-link" style="font:14px/1.4 system-ui,-apple-system,sans-serif;margin:0 0 4px"><a href="https://nschaumann.com/" style="display:inline-block;padding:8px 0;color:#1F4E79;text-decoration:none">← Nathan Schaumann · all projects</a></nav>
+<nav class="home-link" style="font:14px/1.4 system-ui,-apple-system,sans-serif;margin:0 0 4px"><a href="https://nschaumann.com/" style="display:inline-block;padding:8px 0;color:#1F4E79;text-decoration:none">← All Projects</a></nav>
 
 <h1>Which language says the most, fastest?</h1>
 <p class="sub">A relative spoken information-rate study of Spanish, Portuguese, French, Russian and Armenian.</p>
@@ -1044,23 +1048,41 @@ function drawIndex(){
   host.appendChild(svg);
 }
 
-// Per-language numbers behind the index, same order as the ranking.
+// Per-language numbers behind the index. Every column sorts; numbers start high-to-low, names A-Z.
+const TCOLS = [
+  ['Language', '', l => NAME[l], l => NAME[l], 'Language name.'],
+  ['Syllables', 'per second', l => D.audio_sylsec[l], v => v.toFixed(2), 'Syllables spoken per second in the audio narrations.'],
+  ['Words', 'per minute', l => D.wpm.audio_bible[l], v => Math.round(v), 'Words spoken per minute in the audio narrations.'],
+  ['Word length', 'syllables', l => D.spw[l], v => v.toFixed(2), 'Average syllables per word.'],
+  ['Info per word', 'vs Spanish', l => 1 / D.verbosity.combined[l].m, v => v.toFixed(2), 'Meaning carried by each word. Above 1.00 = fewer words than Spanish for the same meaning.'],
+  ['Info per syllable', 'vs Spanish', l => 1 / D.verbosity_syl.combined[l].m, v => v.toFixed(2), 'Meaning carried by each syllable, counted from the written text.'],
+  ['Info per minute', 'vs Spanish', l => D.index.audio_bible.combined[l].m, v => v.toFixed(2), 'The final score: meaning delivered per minute of speech.', true],
+];
+let tSort = {col: 6, dir: -1};
+try { const v = JSON.parse(localStorage.getItem('rate.tableSort')); if (v && TCOLS[v.col] && (v.dir === 1 || v.dir === -1)) tSort = v; } catch (e) {}
 function drawTable(){
   const t = document.getElementById('t-compare');
-  const cols = [
-    ['Syllables', 'per second', l => D.audio_sylsec[l].toFixed(2)],
-    ['Words', 'per minute', l => Math.round(D.wpm.audio_bible[l])],
-    ['Word length', 'syllables', l => D.spw[l].toFixed(2)],
-    ['Info per word', 'vs Spanish', l => (1 / D.verbosity.combined[l].m).toFixed(2)],
-    ['Info per syllable', 'vs Spanish', l => (1 / D.verbosity_syl.combined[l].m).toFixed(2)],
-    ['Info per minute', 'vs Spanish', l => D.index.audio_bible.combined[l].m.toFixed(2), true],
-  ];
-  const rows = LANGS.slice().sort((a, b) => D.index.audio_bible.combined[b].m - D.index.audio_bible.combined[a].m);
-  let h = '<thead><tr><th>Language</th>' + cols.map(c => `<th>${c[0]}<small>${c[1]}</small></th>`).join('') + '</tr></thead><tbody>';
+  const c = TCOLS[tSort.col];
+  const rows = LANGS.slice().sort((a, b) => {
+    const x = c[2](a), y = c[2](b);
+    return (typeof x === 'string' ? x.localeCompare(y) : x - y) * tSort.dir;
+  });
+  let h = '<thead><tr>' + TCOLS.map((k, i) => {
+    const on = i === tSort.col, arrow = on ? (tSort.dir === 1 ? ' ▲' : ' ▼') : '';
+    const aria = on ? (tSort.dir === 1 ? 'ascending' : 'descending') : 'none';
+    return `<th data-col="${i}" aria-sort="${aria}" title="${k[4]}" class="${on ? 'on' : ''}"><button type="button">${k[0]}<span class="arr">${arrow}</span>${k[1] ? `<small>${k[1]}</small>` : ''}</button></th>`;
+  }).join('') + '</tr></thead><tbody>';
   for (const l of rows)
-    h += `<tr><td><span class="chip" style="background:var(--${l})" aria-hidden="true"></span>${NAME[l]}</td>` +
-         cols.map(c => `<td${c[3] ? ' class="hl"' : ''}>${c[2](l)}</td>`).join('') + '</tr>';
+    h += '<tr>' + TCOLS.map((k, i) => i === 0
+      ? `<td><span class="chip" style="background:var(--${l})" aria-hidden="true"></span>${NAME[l]}</td>`
+      : `<td${k[5] ? ' class="hl"' : ''}>${k[3](k[2](l))}</td>`).join('') + '</tr>';
   t.innerHTML = h + '</tbody>';
+  t.querySelectorAll('th').forEach(th => th.onclick = () => {
+    const i = +th.dataset.col;
+    tSort = i === tSort.col ? {col: i, dir: -tSort.dir} : {col: i, dir: i === 0 ? 1 : -1};
+    try { localStorage.setItem('rate.tableSort', JSON.stringify(tSort)); } catch (e) {}
+    drawTable();
+  });
 }
 drawTable();
 
